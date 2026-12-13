@@ -11,8 +11,8 @@
 class CodeindexSync < Formula
   desc "Git-hook-driven index sync for MCP code-search backends such as SocratiCode"
   homepage "https://github.com/mgd43b/codeindex-sync"
-  url "https://registry.npmjs.org/codeindex-sync/-/codeindex-sync-0.5.3.tgz"
-  sha256 "be1f926f53c47da888c5a2fd22b84cbc49ffd523b29273ff8bf268318933f4e8"
+  url "https://registry.npmjs.org/codeindex-sync/-/codeindex-sync-0.5.4.tgz"
+  sha256 "d0f705b961d9b8edff4cdd0955a9a44e36d050da82a436bcf7c742ac74d61eb6"
   license "MIT"
 
   livecheck do
